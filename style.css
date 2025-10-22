@@ -1,0 +1,59 @@
+/* Estilo general */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #fdf6f0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #f7c5cc;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: #4a4a4a;
+}
+
+/* Menú */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #4a4a4a;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #e37b7b;
+}
+
+/* Secciones */
+section {
+    background-color: #fffaf0;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 700px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background-color: #f7c5cc;
+    text-align: center;
+    padding: 10px;
+    color: #4a4a4a;
+}
